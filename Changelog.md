@@ -1,4 +1,4 @@
-## Release 0.6.0.254
+## Release 0.6.0.256
 
 * Added community goal event + support of it in INARA
 * Changed start menu folder from CMDR John Kozak to Elite Log Agent
