@@ -1,1 +1,1 @@
-See [here](../../releases)
+See [releases](../releases)
