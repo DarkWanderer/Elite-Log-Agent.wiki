@@ -1,3 +1,10 @@
-* Application log is located in %appdata%\EliteLogAgent\Log (just copy-paste that to Explorer)
-* Ensure that the API keys are highlighted with green (click "verify" after inputting API key)
+### Known issues:
+* After an update, application may prompt "Windows Defender" screen as "Unknown publisher". This is happening due to:
+  1. application executable being downloaded 'from Internet' from the Windows Defender viewpoint
+  1. the application not being signed (tracked under [#13](../../issues/13))
+
+### Common hints
+* Application log is located in `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer)
 * Log level changes require app restart
+* Ensure that the API keys are highlighted with green (click "verify" after inputting API key):
+  ![screenshot](https://cdn.discordapp.com/attachments/448396053629239296/470148389309251584/unknown.png)
