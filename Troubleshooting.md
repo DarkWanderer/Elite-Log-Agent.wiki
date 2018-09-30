@@ -1,5 +1,5 @@
 ### Known issues
-* After an update, application may prompt "Windows Defender" screen as "Unknown publisher". This is happening due to:
+* After an update, application may cause Windows SmartScreen prompt stating "Unknown publisher". This is happening due to:
   1. application executable being downloaded 'from Internet' from the Windows Defender viewpoint
   1. the application not being signed (tracked under [#13](../../issues/13))
 
