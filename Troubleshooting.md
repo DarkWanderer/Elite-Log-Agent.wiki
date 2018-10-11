@@ -7,5 +7,5 @@
 ### Common hints
 * Application log is located in `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer)
 * Log level changes require app restart
-* Ensure that the API keys are highlighted with green (click "verify" after inputting API key):
+* Ensure that the API keys are highlighted with green (click "Validate" after inputting API key):
   ![screenshot](https://cdn.discordapp.com/attachments/448396053629239296/470148389309251584/unknown.png)
