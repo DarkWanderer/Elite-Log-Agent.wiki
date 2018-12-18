@@ -1,1 +1,1 @@
-See [releases](../releases)
+Changelog is now kept on [releases](../releases) page
