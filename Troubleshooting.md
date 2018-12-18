@@ -2,7 +2,7 @@
 * After an update, application may cause Windows SmartScreen prompt stating "Unknown publisher". This is happening due to:
   1. application executable being downloaded 'from Internet' from the Windows Defender viewpoint
   1. the application not being signed (tracked under [#13](../../issues/13))
-* Commodity data will not be passed until you open Commodity screen on station. This is a limitation of Journal method of data sourcing
+* Commodity, outfitting, shipyard data will not be passed until you open Commodity screen on station. This is a limitation of Journal method of data sourcing
 
 ### Common hints
 * Application log is located in `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer)
