@@ -4,8 +4,11 @@
   1. the application not being signed (tracked under [#13](../../issues/13))
 * Commodity, outfitting, shipyard data will not be passed until you open Commodity screen on station. This is a limitation of Journal method of data sourcing
 
+### How to find logs
+
+Application logs are located in your AppData\Roaming folder (usually C:\Users\<username>\Roaming). To find them, you can use shorthand `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer).
+
 ### Common hints
-* Application log is located in `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer)
 * Log level changes require app restart
 * Ensure that the API keys are highlighted with green (click "Validate" after inputting API key):
   ![screenshot](https://cdn.discordapp.com/attachments/448396053629239296/470148389309251584/unknown.png)
