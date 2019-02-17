@@ -1,6 +1,6 @@
 ## Overview
 
-This function reports exceptions (basically, everything which is logged as "error" in normal logs) to a central server for analysis. This allows project developer (me) to see and analyze rare errors which a user may have not observed, and react quickly to issues after patch
+This function reports exceptions (basically, everything which is logged as "error" in normal logs) to a central server for analysis. This allows project developer (me) to see and analyze rare errors which a user may have not noticed or had not bothered to report, and react quickly to significant issues
 
 ## What data does it collect?
 
