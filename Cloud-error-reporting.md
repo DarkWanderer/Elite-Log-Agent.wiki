@@ -1,6 +1,6 @@
 ## Overview
 
-This function reports exceptions (basically, everything which is logged as "error" in normal logs) to a central server for analysis. This allows project developer (me) to see and analyze rare errors which a user may have not noticed or had not bothered to report, and react quickly to significant issues
+EliteLogAgent has a built in error reporter. This function reports exceptions (basically, everything which is logged as "error" in logs) to a central server for analysis. This allows project developer (me) to see and analyze rare errors which a user may have not noticed or had not bothered to report, and react quickly to significant issues
 
 ## What data does it collect?
 
@@ -8,16 +8,27 @@ The logger collects following data:
 * Application version
 * Exception type/message
 * Place in code where exception happened (stack trace)
-* For exceptions caused by incorrect data: 'payload' of the message (the part which contains data about character) which caused error
+* For exceptions caused by incorrect data: 'payload' of the message (your game character data) which caused error
 
 Logger *does not* collect:
 * Names
 * Emails
+* API keys
 * Any other personal information pertaining to player and/or PC
 
-Note: exception data will contain error information which will be in OS language
+Note: exception data may contain:
 
-## How to disable?
+* Path to journal file which caused error (in rare cases of journal read exception)
+* Exception message with your language
+
+However, I do not consider this data "personally identifiable"
+
+## What services does the data pass through?
+
+1. Microsoft Azure
+2. logz.io
+
+## How to disable sharing of any data?
 
 1. Open settings
 2. Uncheck "Report errors to Cloud service" checkbox
