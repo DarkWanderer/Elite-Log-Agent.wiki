@@ -6,7 +6,7 @@
 
 ### How to find logs
 
-Application logs are located in your AppData\Roaming folder (usually C:\Users\<username>\Roaming). To find them, you can use shorthand `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer).
+Application logs are located in your `AppData\Roaming` folder (usually `C:\Users\<username>\Roaming\EliteLogAgent\Log`). To find them, you can use shorthand `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer).
 
 ### Common hints
 * Log level changes require app restart
