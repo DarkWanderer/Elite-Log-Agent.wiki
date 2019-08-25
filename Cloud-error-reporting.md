@@ -9,7 +9,7 @@ The logger collects following data:
 * Exception type/message
 * Place in code where exception happened (stack trace)
 * For exceptions caused by incorrect data: 'payload' of the message (your game character data) which caused error
-* Commander name/ID
+* Commander name/ID where relevant to error
 
 Logger *does not* collect:
 * Actual real-life names
