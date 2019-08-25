@@ -12,9 +12,10 @@ The logger collects following data:
 * Commander name/ID
 
 Logger *does not* collect:
-* Names
+* Actual real-life names
 * Emails
 * API keys
+* IP addresses
 * Any other personal information pertaining to player and/or PC
 
 Note: exception data may contain:
