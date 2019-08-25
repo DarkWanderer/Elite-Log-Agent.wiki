@@ -9,6 +9,7 @@ The logger collects following data:
 * Exception type/message
 * Place in code where exception happened (stack trace)
 * For exceptions caused by incorrect data: 'payload' of the message (your game character data) which caused error
+* Commander name/ID
 
 Logger *does not* collect:
 * Names
@@ -18,10 +19,8 @@ Logger *does not* collect:
 
 Note: exception data may contain:
 
-* Path to journal file which caused error (in rare cases of journal read exception)
+* Path to journal file which caused error (in case of journal read exception)
 * Exception message with your language
-
-However, I do not consider this data "personally identifiable"
 
 ## What services does the data pass through?
 
