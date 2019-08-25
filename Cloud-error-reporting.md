@@ -28,6 +28,10 @@ Note: exception data may contain:
 1. Microsoft Azure
 2. logz.io
 
+## How long is the data stored?
+
+3 days (logz.io free tier)
+
 ## How to disable sharing of any data?
 
 1. Open settings
