@@ -6,9 +6,9 @@
 
 ### How to find logs
 
-Application logs for ClickOnce version are located in your `AppData\Roaming` folder (usually `C:\Users\<username>\AppData\Roaming\EliteLogAgent\Log`). To find them, you can use shorthand `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer).
+Application logs for ClickOnce (installed) version are located in your `AppData\Roaming` folder (usually `C:\Users\<username>\AppData\Roaming\EliteLogAgent\Log`). To find them, you can use shorthand `%appdata%\EliteLogAgent\Log` (just copy-paste that to Explorer).
 
-Logs of portable version are written at same location as the app
+Logs of portable (.zip) version are written at same location as the app
 
 ### Common hints
 * Log level changes require app restart
